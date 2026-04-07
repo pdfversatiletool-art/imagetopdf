@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Split PDF Online</title>
+    <meta name="description" content="Remove PDF pages by selecting it. Convert Image to PDF online, easily, fast and free."/>
+    <meta name="keywords" content="Remove PDf pages, Image to PDF, Merge PDF, split PDF, combine PDF, extract PDF, compress PDF, convert PDF, Word to PDF, JPG to PDF, Add Pages to PDF"/>
+    <!-- <link rel="stylesheet" href="/css/main.css"> -->
+    <link rel="stylesheet" href="/css/splitpdf.css">
+    <meta name="robots" content="index,follow">
+</head>
+
+<%- include("../components/header") %>
+
+<body>
+
+        <div class="mx-auto">
+            <div id="pickPDFContainer">
+                <%- include('../components/SplitPDF/pickPDF.ejs') %>
+            </div>
+            <div id="splitPDFEnableContainer" class="hidden">
+                <%- include('../components/SplitPDF/splitPDFEnable.ejs') %>
+            </div>
+        </div>
+
+        
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@latest/build/pdf.min.js"></script>
+
+<script src="/js/splitpdf.js"></script>
+
+</html>
